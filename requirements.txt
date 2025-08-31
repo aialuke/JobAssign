@@ -1,0 +1,16 @@
+# Flask Job Assignment Tool - Requirements
+# Core dependencies for the job assignment tool
+
+# Web Framework
+Flask==3.1.1
+Werkzeug==3.1.3
+
+# Production WSGI Server
+gunicorn==23.0.0
+
+# System Requirements
+# Python >= 3.13
+
+# Note: This application uses only Python standard library modules
+# for core functionality (urllib.parse, csv, datetime, os, logging)
+# to maintain simplicity and minimize dependencies.

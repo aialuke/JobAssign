@@ -1,0 +1,6 @@
+{
+    "python.defaultInterpreter": "./venv/bin/python",
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.diagnosticMode": "workspace"
+}
